@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Studios | Premium Photography</title>
+    <meta name="description" content="Lumina Studios offers premium, cinematic photography for weddings, portraits, and fashion.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUMINA</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal-text">Capture The <span>Moment</span></h1>
+            <p class="reveal-text delay-1">Cinematic photography that tells your unique story with elegance and timeless beauty.</p>
+            <a href="#portfolio" class="cta-button reveal-text delay-2">View Our Work</a>
+        </div>
+        <div class="hero-image-wrapper reveal-image">
+            <div class="hero-image"></div>
+        </div>
+    </header>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2>Our Portfolio</h2>
+            <p>A glimpse into our visual narratives.</p>
+        </div>
+        <div class="gallery">
+            <div class="gallery-item" tabindex="0">
+                <img src="images/portrait_photo.png" alt="High Fashion Portrait" loading="lazy">
+                <div class="overlay">
+                    <h3>High Fashion</h3>
+                    <p>Editorial & Portraiture</p>
+                </div>
+            </div>
+            <div class="gallery-item" tabindex="0">
+                <img src="images/wedding_photo.png" alt="Cinematic Wedding" loading="lazy">
+                <div class="overlay">
+                    <h3>Weddings</h3>
+                    <p>Timeless Memories</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Expertise</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">📸</div>
+                <h3>Portrait Photography</h3>
+                <p>Professional headshots, fashion editorials, and creative portraits tailored to your personality.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">💍</div>
+                <h3>Wedding Coverage</h3>
+                <p>Comprehensive wedding photography capturing every magical moment of your special day.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🎬</div>
+                <h3>Commercial & Editorial</h3>
+                <p>High-end product and brand photography designed to elevate your business presence.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Let's Create Together</h2>
+            <p>Ready to book your session? Reach out to us to discuss your vision.</p>
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="4" required placeholder=" "></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="submit-button">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lumina Studios. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
